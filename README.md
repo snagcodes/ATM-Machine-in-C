@@ -1,18 +1,22 @@
 #ATM-MACHINE-IN C
+
+
 This is a simple ATM project in C language.
 
-this project is made for beginners to understand how if else and while loops works in c.
+This project is made for beginners to understand how if else and while loops works in c.
 
 #FEATURES
 
 
 you can check your
 
-#balance 
+1.balance 
 
-#deposit money
+2.deposit money
 
-#withdraw money in this.
+3.withdraw money in this.
+
+
 
 ##PIN
 PIN: 1234
